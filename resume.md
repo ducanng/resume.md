@@ -49,21 +49,30 @@ It was my first real-world experience and a great environment where I gained han
 - Participated in a 1.5-month training program focused on software development processes including Scrum, Quality Management, and Security Policies
 - Received technical training in **Golang**, **Ruby on Rails**, **PostgreSQL**, and **Linux** -->
 
-**AI-Powered Accounting Automation** | **Role:** AI Integration Developer | **Team size:** 11
+**AI-Powered Accounting Automation** | **Role:** AI Integration Developer
 
-**Description:** AI-driven tool for automating the extraction of financial data from documents using **Google Document AI** and **OpenAI** .
+**Description:** AI-driven tool for automating the extraction and reconciliation of financial data using **Google Gemini AI** and **Eden AI**.
 
-<!-- - Developed a document processing system to help accountants extract structured data from PDFs (bank statements, checks). -->
+- **Intelligent Document Processing (IDP) Pipeline:**
+  - Architected **Multi-Phase OCR Pipeline** (Upload → **Preprocessing** → OCR → Polling → Reconciliation) with intelligent routing (Eden AI / Google AI).
+  - Integrated **Advanced Preprocessing** using **OCRmyPDF**, **QPDF**, and **Poppler Utils** to decrypt, deskew, and optimize files, ensuring high-quality input for downstream AI models.
+  - Designed **Dual-Mode Processing** (Batch vs. Real-time) using **Gemini Batch API** for cost efficiency and **Async Parallel Workers** for urgent jobs.
+  - Implemented **Adaptive Polling** and robust error handling ensuring 99.9% reliability.
 
-- Designed and built pipeline using **Google Document AI (Form Parser)** & **OpenAI gpt-4o** for OCR, parsing, validation, and normalization.
-- Built batch/online APIs, handled parsing of 5+ bank formats, visualized outputs with **bounding box highlights**.
-- Integrated with QuickBooks Desktop, applying AI-driven field mapping to structured accounting schemas
-- Set up CI/CD using **Jenkins**, **Brakeman**, and **SonarQube** for security, code quality, and test automation
-- Achieved **90% automation**, **95% accuracy**, and reduced processing time from 3 hours → **<15 minutes** per case.
+- **Automated Financial Reconciliation System:**
+  - Architected **Unified Transaction Reconciliation Engine** handling both **Bank Statements** and **Checks**, utilizing **Polymorphic Design** to unify processing across diverse document types.
+  - Implemented **AI-driven Vendor Research** combining **Gemini** & **Google Search** to identify merchants from ambiguous memos and auto-assign accounting categories.
+  - Engineered **Advanced Pattern Matching** for checks using **Jaro-Winkler Similarity** to map handwritten payees with **85%+ accuracy** without AI costs.
+  - Optimized pipeline concurrency with **PostgreSQL Advisory Locks** and **Bulk SQL Operations**, ensuring data integrity during high-volume parallel processing.
 
-**Technology:** Ruby on Rails, ReactJS (Tailwind), PostgreSQL, Nginx, Passenger, Google Document AI, Open AI
+- **Core Metrics & Integration:**
+  - Set up CI/CD using **Jenkins**, **Brakeman**, and **SonarQube** for security, code quality, and test automation.
+  - Integrated with QuickBooks Desktop, applying AI-driven field mapping to structured accounting schemas.
+  - Achieved **90% automation**, **95% accuracy**, and reduced processing time from 30 minutes → **3-5 minutes** per case.
 
-**QBO Management Tool** | **Role:** Associate Developer | **Team size:** 2
+**Technology:** Ruby on Rails, ReactJS (Tailwind), PostgreSQL, Nginx, Passenger, Google Gemini AI, Eden AI, Solid Queue
+
+**QBO Management Tool** | **Role:** Associate Developer
 
 **Description:** An internal tool to help the accounting team manage tasks from emails and generate weekly/monthly reports.
 
@@ -76,7 +85,7 @@ It was my first real-world experience and a great environment where I gained han
 
 **Technology:** Ruby on Rails, ElectronJS, PostgreSQL, Passenger
 
-## Projects
+<!-- ## Projects
 
 ### <span>URL Shortener</span> <span>Aug 2022 -- Current</span>
 
@@ -89,7 +98,7 @@ It was my first real-world experience and a great environment where I gained han
 
 **Technology:** Golang, gRPC, Swagger, PostgreSQL, Redis, Docker
 
-**Link:** [https://github.com/ducanng/URLShortener](https://github.com/ducanng/URLShortener)
+**Link:** [https://github.com/ducanng/URLShortener](https://github.com/ducanng/URLShortener) -->
 
 ## Education
 
@@ -105,6 +114,6 @@ Bachelor of Science in Information Technology
 
 ## Skills
 
-**Languages:** Go, Ruby  
-**Databases:** PostgreSQL, MySQL  
-**Tools:** Docker, Git
+**Languages:** Ruby (Rails), Go, JavaScript (ReactJS)
+**Backend & Database:** PostgreSQL, Redis, Solid Queue
+**Infrastructure & Tools:** Docker, Jenkins, Git, Nginx, Linux
