@@ -66,7 +66,7 @@ hand -->
 - Designed **PostgreSQL** schema for URL mappings and integrated **Redis** caching to reduce repeated database lookups.
 - Containerized with **Docker** and documented APIs with **Swagger** for reproducible setup and easier API testing.
 
-**Technology:** Golang, gRPC, Swagger, PostgreSQL, Redis, Docker.
+**Technology**: Go, Gin, gRPC, Swagger, PostgreSQL, Redis, Docker.
 
 **Link:** [https://github.com/ducanng/URLShortener](https://github.com/ducanng/URLShortener)
 
@@ -86,5 +86,5 @@ Bachelor of Science in Information Technology
 
 **Languages & Frameworks**: Go, Ruby, JavaScript, Ruby on Rails, Gin, GORM
 
-**Databases & Tools**: PostgreSQL, MySQL, Git, Docker, Swagger
+**Databases & Tools**: PostgreSQL, MySQL, Git, Docker, Linux, Swagger
 <!-- **AI Integration:** Gemini AI, GCP Document AI, Eden AI -->
