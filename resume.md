@@ -62,7 +62,7 @@ hand -->
 
 ### <span>URL Shortener</span> <span>Aug 2022 -- Dec 2022</span>
 
-- Initially built REST APIs using Go and **Gorilla/mux**, then migrated routing to **Gin** and redesigned part of the service using **gRPC**.
+- Built REST APIs in Go with Gorilla/mux, then migrated routing to Gin and redesigned part of the service using gRPC.
 - Designed **PostgreSQL** schema for URL mappings and integrated **Redis** caching to reduce repeated database lookups.
 - Containerized with **Docker** and documented APIs with **Swagger** for reproducible setup and easier API testing.
 
