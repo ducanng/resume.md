@@ -1,16 +1,16 @@
 <!-- The (first) h1 will be used as the <title> of the HTML page -->
 
 # Nguyen Duc An
-
 <!-- The unordered list immediately after the h1 will be formatted on a single
 line. It is intended to be used for contact details -->
+<!-- <p style="text-align: center; font-size: 14px; margin: 0;">Software Engineer</p> -->
 
-- <ngducan.swe@mail.com>
+- <ngducan.swe@gmail.com>
 - (84) 819-394-076
-- 6 District, Ho Chi Minh City
+- Binh Phu District, Ho Chi Minh City
 - [linkedin.com/in/ducanngta](https://www.linkedin.com/in/ducanngta/)
 - [github.com/ducanng](https://github.com/ducanng)
-- [leetcode.com/u/ducanng](https://leetcode.com/u/ducanng/)
+<!-- - [leetcode.com/u/ducanng](https://leetcode.com/u/ducanng/) -->
 <!-- - [richardhendricks.example.com](http://richardhendricks.example.com) -->
 
 <!-- The paragraph after the h1 and ul and before the first h2 is optional. It
@@ -19,29 +19,15 @@ is intended to be used for a short summary. -->
 <!-- CEO and Software Engineer with knowledge of applied information theory,
 including optimizing lossless compression schema of both the length-limited and
 adaptive variants. -->
-<!--
-Aspiring Backend Engineer with hands-on experience in building real-world AI-integrated tools and scalable web applications using Golang and Ruby on Rails. Strong foundation in backend system design, cloud services, and Agile methodologies. Passionate about solving business problems with technology. -->
+
+Backend Software Engineer with 2+ years building RESTful APIs and backend services using Go, Ruby on Rails, PostgreSQL, and MySQL. Strong in API design, debugging, and Agile delivery.
 
 ## Experience
 
 <!-- You have to wrap the "left" and "right" half of these headings in spans by
 hand -->
 
-### <span>Intership Software Engineer, Aemi</span> <span>Apr 2023 -- Nov 2023</span>
-
-<!-- **AEMI** is a B2B e-commerce platform that connects cosmetic shop owners with trusted brands and suppliers.   -->
-
-It was my first real-world experience and a great environment where I gained hands-on skills in both software development and soft skills.
-
-<!-- - Built and updated REST APIs using GORM and MySQL
-- Received tasks, fixed bugs, and added new features based on team requests
-- Worked with other team members to understand requirements and deliver solutions
-- Improved communication, teamwork, and learned from different working styles -->
-
-- Developed REST APIs using **GORM** and **MySQL** for B2B e-commerce platform
-- Collaborated in feature development and resolved bugs based on team feedback
-
-### <span>Associate Developer, Bestarion</span> <span>Sep 2024 -- Present</span>
+### <span>Software Engineer, Bestarion</span> <span>Sep 2024 -- Mar 2026</span>
 
 <!-- **Bestarion** is a software development service provider with standardized Agile/Scrum development processes. -->
 
@@ -49,51 +35,44 @@ It was my first real-world experience and a great environment where I gained han
 - Participated in a 1.5-month training program focused on software development processes including Scrum, Quality Management, and Security Policies
 - Received technical training in **Golang**, **Ruby on Rails**, **PostgreSQL**, and **Linux** -->
 
-**AI-Powered Accounting Automation** | **Role:** AI Integration Developer | **Team size:** 11
+**Quickbooks Automation Tool**: Internal Rails/PostgreSQL tool that converts bank statements and check images into QuickBooks-ready data through OCR extraction, transaction mapping, anomaly detection, and export, replacing a 1–4 hour/book manual process.
+  <!-- **Description:** Internal bank statement and check image processing tool that converts PDFs to QuickBooks-ready data through OCR extraction, transaction mapping, anomaly detection, and export, replacing a 1–4 hour/book manual process. Built with Ruby on Rails and PostgreSQL, utilizing SolidQueue for async processing, and Gemini AI for document analysis. -->
 
-**Description:** AI-driven tool for automating the extraction of financial data from documents using **Google Document AI** and **OpenAI** .
+<!-- - Designed an async document processing architecture to handle external OCR API calls, using SolidQueue with step-based job chaining, adaptive self-scheduling polling, per-document concurrency locks, and database-backed pipeline tracking -->
+- Built a **3-phase OCR pipeline** for bank statements, migrating from standard APIs (**GCP Document AI**, **Eden AI**) to **Gemini AI**, improving extraction accuracy from **~85% to ~95%** via prompt engineering.
+- Optimized Gemini AI document processing from single whole-PDF requests to **concurrent per-page calls**, reducing processing time by **~70%**.
+- Developed a check-image extraction pipeline, replacing **OpenAI** with **Gemini AI** to lower per-document cost by **~60%**; iteratively refined prompts to reach **~90% field-level accuracy**.
+- Implemented transaction-to-account mapping using **Trie-based fuzzy matching** on historical data, falling back to **Gemini AI** with **Google Search grounding** for unmatched transactions, achieving **~85% auto-match rate**.
+- Built a **rule-based anomaly detection engine** automating **5 of 10+** manual QA checklist rules, pre-flagging transaction anomalies to reduce manual review effort.
 
-<!-- - Developed a document processing system to help accountants extract structured data from PDFs (bank statements, checks). -->
+**QBO Management Tool**: An internal tool to help the accounting team manage tasks from emails and generate weekly/monthly reports. Built with Ruby on Rails and Electron.js.
 
-- Designed and built pipeline using **Google Document AI (Form Parser)** & **OpenAI gpt-4o** for OCR, parsing, validation, and normalization.
-- Built batch/online APIs, handled parsing of 5+ bank formats, visualized outputs with **bounding box highlights**.
-- Integrated with QuickBooks Desktop, applying AI-driven field mapping to structured accounting schemas
-- Set up CI/CD using **Jenkins**, **Brakeman**, and **SonarQube** for security, code quality, and test automation
-- Achieved **90% automation**, **95% accuracy**, and reduced processing time from 3 hours → **<15 minutes** per case.
+- Self-learned **Electron.js** and resolved **30+ legacy bugs** to restore tool stability for daily operations.
+- Refactored a core table module (**4K+ lines**, used across all features) into **9 modular sub-components**, reducing recurring bugs and improving maintainability.
+- Planned and delivered **20+ new features** and a **redesigned workflow** with 1 colleague by independently gathering requirements, building long-term roadmaps, and executing full-stack development, reducing operational effort by **~10%** compared to the previous tool version.
+<!-- - Self-learned Electron.js, resolved 30+ legacy bugs, and refactored a 4K-line core module into 9 modular sub-components, improving maintainability
+- Planned and delivered 20+ new features with redesigned workflow, reducing operational effort by ~10% -->
 
-**Technology:** Ruby on Rails, ReactJS (Tailwind), PostgreSQL, Nginx, Passenger, Google Document AI, Open AI
+### <span>Software Engineer (Part-time), Aemi</span> <span>Apr 2023 -- Nov 2023</span>
 
-**QBO Management Tool** | **Role:** Associate Developer | **Team size:** 2
-
-**Description:** An internal tool to help the accounting team manage tasks from emails and generate weekly/monthly reports.
-
-- Collaborated directly with end users to gather requirements and suggest workflow improvements
-- Wrote clear specifications and contributed to UI design for core features
-- Developed new functionalities and enhanced existing modules to improve usability and performance
-- Debugged and refactored code to ensure system stability and better user experience
-- Worked within an Agile/Scrum process, participating in sprint planning and progress reviews
-- Strengthened skills in communication, documentation, time management, and cross-team collaboration
-
-**Technology:** Ruby on Rails, ElectronJS, PostgreSQL, Passenger
+- Built and maintained B2B e-commerce REST APIs in **Go** with **GORM** and **MySQL**.
+- Analyzed requests, designed API changes, implemented backend logic, modified APIs, and fixed bugs.
 
 ## Projects
 
-### <span>URL Shortener</span> <span>Aug 2022 -- Current</span>
+### <span>URL Shortener</span> <span>Aug 2022 -- Dec 2022</span>
 
-**Description:** **URL Shortener** is a service that allows users to shorten URLs and choose between gRPC or JSON responses.
+- Built REST APIs in Go with Gorilla/mux, then migrated routing to Gin and redesigned part of the service using gRPC.
+- Designed **PostgreSQL** schema for URL mappings and integrated **Redis** caching to reduce repeated database lookups.
+- Containerized with **Docker** and documented APIs with **Swagger** for reproducible setup and easier API testing.
 
-- Initially built a REST API using Gorilla/mux, containerized with Docker, and used PostgreSQL for data storage
-- Later rebuilt the system (July 13–31, 2022) using gRPC and Swagger for better structure and documentation
-- Generated service code from .proto files and implemented APIs with Gin and Swagger for gRPC documentation
-- Improved performance by learning and applying caching techniques with Redis
-
-**Technology:** Golang, gRPC, Swagger, PostgreSQL, Redis, Docker
+**Technology**: Go, Gin, gRPC, Swagger, PostgreSQL, Redis, Docker.
 
 **Link:** [https://github.com/ducanng/URLShortener](https://github.com/ducanng/URLShortener)
 
 ## Education
 
-### <span>University of Science, VNU-HCMC</span> <span>2020 -- 2024</span>
+### <span>University of Science, VNU-HCMC</span> <span>Expected Graduation: June 2026</span>
 
 Bachelor of Science in Information Technology
 
@@ -105,6 +84,7 @@ Bachelor of Science in Information Technology
 
 ## Skills
 
-**Languages:** Go, Ruby  
-**Databases:** PostgreSQL, MySQL  
-**Tools:** Docker, Git
+**Languages & Frameworks**: Go, Ruby, JavaScript, Ruby on Rails, Gin, GORM
+
+**Databases & Tools**: PostgreSQL, MySQL, Git, Docker, Linux, Swagger
+<!-- **AI Integration:** Gemini AI, GCP Document AI, Eden AI -->
