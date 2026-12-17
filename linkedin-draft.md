@@ -88,7 +88,7 @@ Link: https://github.com/ducanng/URLShortener
 
 ## Education
 
-### University of Science, VNU-HCMC · Expected Graduation: June 2026
+### University of Science, VNU-HCMC · Graduated: Nov 2026
 
 Bachelor of Science in Information Technology
 

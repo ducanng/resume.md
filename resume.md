@@ -72,7 +72,7 @@ hand -->
 
 ## Education
 
-### <span>University of Science, VNU-HCMC</span> <span>Expected Graduation: June 2026</span>
+### <span>University of Science, VNU-HCMC</span> <span>Graduated: Nov 2026</span>
 
 Bachelor of Science in Information Technology
 
