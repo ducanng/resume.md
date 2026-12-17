@@ -35,26 +35,26 @@ hand -->
 - Participated in a 1.5-month training program focused on software development processes including Scrum, Quality Management, and Security Policies
 - Received technical training in **Golang**, **Ruby on Rails**, **PostgreSQL**, and **Linux** -->
 
-**QuickBooks Automation Tool**: Built a **Rails/PostgreSQL backend system** with **Solid Queue** and OCR/AI API integrations to convert bank statement and check-image PDFs into structured QuickBooks-ready data, replacing a **1–4 hour/book manual workflow**.
+**QuickBooks Automation Tool**: Built a Rails/PostgreSQL backend system with Solid Queue and OCR/AI API integrations to convert bank statement and check-image PDFs into structured QuickBooks-ready data, replacing a 1–4 hour/book manual workflow.
 
-- Designed and implemented **async document processing workflows** using **Solid Queue** and scheduled jobs to handle long-running OCR/AI API calls from **Google Document AI, Eden AI, and Gemini AI**.
-- Built a **3-phase OCR pipeline** for bank statements, improving extraction accuracy from **~85% to ~95%**.
-- Optimized document processing by moving from whole-PDF requests to **concurrent per-page processing**, reducing processing time by **~70%**.
-- Developed a check-image extraction workflow and migrated from **OpenAI to Gemini AI**, reducing per-document cost by **~60%** while reaching **~90% field-level accuracy**.
-- Implemented transaction-to-account mapping using **Trie-based fuzzy matching** with AI fallback for unmatched cases, achieving **~85% auto-match rate**.
-- Built rule-based anomaly detection for **5+ accounting QA rules**, pre-flagging transaction issues and reducing manual review effort.
+- Designed and implemented async document processing workflows using Solid Queue and scheduled jobs to handle long-running OCR/AI API calls from Google Document AI, Eden AI, and Gemini AI.
+- Built a 3-phase OCR pipeline for bank statements, improving extraction accuracy from ~85% to ~95%.
+- Optimized document processing by moving from whole-PDF requests to concurrent per-page processing, reducing processing time by ~70%.
+- Developed a check-image extraction workflow and migrated from OpenAI to Gemini AI, reducing per-document cost by ~60% while reaching ~90% field-level accuracy.
+- Implemented transaction-to-account mapping using Trie-based fuzzy matching with AI fallback for unmatched cases, achieving ~85% auto-match rate.
+- Built rule-based anomaly detection for 5+ accounting QA rules, pre-flagging transaction issues and reducing manual review effort.
 
 **QBO Management Tool**: Built an internal application using Ruby on Rails, PostgreSQL, and an Electron.js desktop client to manage email-based accounting tasks and automate weekly/monthly report generation.
 
-- Self-learned **Electron.js** and resolved **30+ legacy bugs** to restore tool stability for daily operations.
-- Refactored a core table module (**4K+ lines**, used across all features) into **9 modular sub-components**, reducing recurring bugs and improving maintainability.
-- Planned and delivered **20+ features** and a **redesigned workflow** by gathering requirements directly from accounting users, reducing operational effort by **~10%**.
+- Self-learned Electron.js and resolved 30+ legacy bugs to restore tool stability for daily operations.
+- Refactored a core table module (4K+ lines, used across all features) into 9 modular sub-components, reducing recurring bugs and improving maintainability.
+- Planned and delivered 20+ features and a redesigned workflow by gathering requirements directly from accounting users, reducing operational effort by ~10%.
 <!-- - Self-learned Electron.js, resolved 30+ legacy bugs, and refactored a 4K-line core module into 9 modular sub-components, improving maintainability
 - Planned and delivered 20+ new features with redesigned workflow, reducing operational effort by ~10% -->
 
 ### <span>Software Engineer (Part-time), Aemi</span> <span>Apr 2023 -- Nov 2023</span>
 
-- Built and maintained B2B e-commerce REST APIs in **Go** with **GORM** and **MySQL**.
+- Built and maintained B2B e-commerce REST APIs in Go with GORM and MySQL.
 - Implemented API changes, database updates, and backend business logic based on product requirements
 - Debugged production issues and fixed API bugs to improve reliability for internal and customer-facing workflows.
 
@@ -63,8 +63,8 @@ hand -->
 ### <span>URL Shortener</span> <span>Aug 2022 -- Dec 2022</span>
 
 - Built REST APIs in Go with Gorilla/mux, then migrated routing to Gin and redesigned part of the service using gRPC.
-- Designed **PostgreSQL** schema for URL mappings and integrated **Redis** caching to reduce repeated database lookups.
-- Containerized with **Docker** and documented APIs with **Swagger** for reproducible setup and easier API testing.
+- Designed PostgreSQL schema for URL mappings and integrated Redis caching to reduce repeated database lookups.
+- Containerized with Docker and documented APIs with Swagger for reproducible setup and easier API testing.
 
 **Technology**: Go, Gin, gRPC, Swagger, PostgreSQL, Redis, Docker.
 
